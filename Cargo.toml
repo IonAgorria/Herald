@@ -8,7 +8,7 @@ edition = "2021"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-actix-web = { version = "4", features = ["rustls-0_23"] }
+actix-web = { version = "4", default-features = false, features = ["rustls-0_23", "compat", "compress-gzip", "cookies", "http2", "macros", "unicode"] }
 actix-http = { version = "3", features = ["ws"] }
 rustls = "0.23"
 rustls-pemfile = "2.1"
